@@ -1,0 +1,265 @@
+/* ======== General Styles: Black & White Theme ======== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #ffffff;
+  color: #111111;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem 0;
+}
+
+header {
+  background: #fff;
+  color: #111;
+  text-align: center;
+  padding: 2rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  font-weight: 600;
+}
+
+header p {
+  font-size: 1.1rem;
+  color: #444;
+  margin-top: 0.5rem;
+}
+
+.resume-btn {
+  display: inline-block;
+  background: #111;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  margin: 1rem 0.5rem 0;
+  transition: background 0.3s ease;
+}
+
+.resume-btn:hover {
+  background: #333;
+}
+
+.social-links {
+  margin-top: 0.8rem;
+}
+
+.social-links a {
+  margin: 0 0.5rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: #111;
+  transition: color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #555;
+  text-decoration: underline;
+}
+
+nav {
+  background-color: #fff;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  margin: 0;
+  padding: 0.8rem 0;
+}
+
+nav ul li {
+  margin: 0 1.2rem;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+  transition: border-bottom 0.3s ease;
+  padding-bottom: 4px;
+}
+
+nav ul li a:hover {
+  border-bottom: 2px solid #111;
+}
+
+.section h2 {
+  text-align: center;
+  color: #111;
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+}
+
+.section p, .section li {
+  font-size: 1rem;
+  color: #333;
+}
+
+.skills-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1.2rem;
+  padding: 1rem;
+  background: #fafafa;
+  border-radius: 8px;
+  border: 1px solid #eee;
+}
+
+.skill-card {
+  background: white;
+  border-left: 5px solid #111;
+  padding: 1rem;
+  border-radius: 6px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  font-weight: 500;
+  color: #111;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  background: #f9f9f9;
+}
+
+.project, .cert-card {
+  background: #fff;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.2rem;
+  border-radius: 8px;
+  border: 1px solid #e6e6e6;
+  transition: box-shadow 0.3s;
+}
+
+.project:hover, .cert-card:hover {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.certification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.language-section {
+  background: #fafafa;
+  padding: 1rem;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+.language-section h2 {
+  text-align: left;
+}
+
+.language-section ul {
+  list-style: disc;
+  padding-left: 1.2rem;
+}
+
+.language-section li {
+  font-size: 1rem;
+  margin: 0.4rem 0;
+}
+
+.bio-contact p {
+  margin: 0.4rem 0;
+  color: #111;
+}
+
+.contact-form {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  background: #fefefe;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 0.8rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  background-color: #fff;
+  color: #111;
+}
+
+.contact-form button {
+  background: #111;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  font-size: 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #333;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+footer {
+  text-align: center;
+  background: #f3f3f3;
+  color: #555;
+  padding: 1rem 0;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+}
+
+@media screen and (max-width: 768px) {
+  nav ul {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .skills-container {
+    grid-template-columns: 1fr;
+  }
+
+  .language-section {
+    text-align: center;
+  }
+
+  .language-section ul {
+    padding-left: 0;
+    list-style: none;
+  }
+}
